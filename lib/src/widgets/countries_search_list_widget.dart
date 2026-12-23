@@ -15,7 +15,7 @@ class CountrySearchListWidget extends StatefulWidget {
   final bool? useEmoji;
   final SelectorConfig selectorConfig;
 
-  CountrySearchListWidget(
+  const CountrySearchListWidget(
     this.countries,
     this.locale, {
     required this.selectorConfig,
@@ -32,7 +32,7 @@ class CountrySearchListWidget extends StatefulWidget {
 }
 
 class _CountrySearchListWidgetState extends State<CountrySearchListWidget> {
-  late TextEditingController _searchController = TextEditingController();
+  late final TextEditingController _searchController = TextEditingController();
   late List<Country> filteredCountries;
 
   bool isSearchInputEmpty = true;
